@@ -48,7 +48,7 @@ Milestones 1 through 10 are complete. Milestone 11 deployment is documented belo
 - QR destinations are derived from the current site host for local and hosted use;
 - login preserves the scanned bin destination for signed-out visitors.
 - one bin or every bin in a location can be prepared for browser printing;
-- labels use a 4 Ã— 2 inch layout with 10 labels per US Letter sheet;
+- labels use a 4 × 2 inch layout with 10 labels per US Letter sheet;
 - print-only CSS removes navigation and preserves QR contrast;
 - labels include location, bin number, description, and permanent QR code.
 - destructive actions require confirmation and relational rules protect data;
@@ -63,10 +63,10 @@ Milestones 1 through 10 are complete. Milestone 11 deployment is documented belo
 
 The print preview includes these Avery-compatible presets:
 
-- 5160/8160: 1 Ã— 2â… inches, 30 per sheet;
-- 5163/8163: 2 Ã— 4 inches, 10 per sheet (recommended for most bins);
-- 5164/8164: 3â…“ Ã— 4 inches, 6 per sheet;
-- 5168/8168: 3Â½ Ã— 5 inches, 4 per sheet.
+- 5160/8160: 1 × 2⅝ inches, 30 per sheet;
+- 5163/8163: 2 × 4 inches, 10 per sheet (recommended for most bins);
+- 5164/8164: 3⅓ × 4 inches, 6 per sheet;
+- 5168/8168: 3½ × 5 inches, 4 per sheet.
 
 Open a bin to print one label, or open a location to print all its labels. Pick
 the matching Avery size in the preview before opening the browser print dialog.
@@ -191,4 +191,3 @@ same, while deployment has fewer moving pieces.
 
 Photo storage is deliberately not enabled. A future photo milestone can add an
 R2 bucket without changing the inventory tables.
-

@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1785780890038,
+      "tag": "0000_powerful_firestar",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1785780911246,
+      "tag": "0001_watery_omega_flight",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1785783332847,
+      "tag": "0002_furry_frog_thor",
+      "breakpoints": true
+    }
+  ]
+}
